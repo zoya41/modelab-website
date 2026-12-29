@@ -1,0 +1,10 @@
+.sidebar{width:250px;min-height:100vh;background:#101010;border-right:1px solid #262626;padding:28px 20px;box-sizing:border-box;display:flex;flex-direction:column}
+.sidebar-logo{display:flex;align-items:center;gap:13px;margin-bottom:42px}
+.logo-badge{width:54px;height:54px;flex-shrink:0;display:flex;align-items:center;justify-content:center;clip-path:polygon(0 0,100% 0,100% 72%,72% 100%,0 100%);background:linear-gradient(135deg,#ffd166,#f5a623 45%,#c46a00);color:#111;font-size:34px;font-weight:900;font-style:italic;filter:drop-shadow(0 8px 14px rgba(245,166,35,.35))}
+.sidebar-logo h2{margin:0;color:#f5a623;font-size:22px;letter-spacing:1px}
+.sidebar-logo p{margin:3px 0 0;color:#bdbdbd;font-size:11px;letter-spacing:2px}
+.sidebar nav{display:flex;flex-direction:column;gap:8px}
+.sidebar nav a{color:#e8e8e8;text-decoration:none;padding:13px 14px;border-radius:10px;border-left:3px solid transparent;font-size:16px}
+.sidebar nav a:hover{background:#1c1c1c}
+.sidebar nav a.active{background:#241a08;color:#ffb63e;border-left:3px solid #f5a623;font-weight:700}
+.sidebar-footer{margin-top:auto;color:#9a9a9a;font-size:13px}
